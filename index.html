@@ -178,15 +178,7 @@
 	function initEmbeddedMessaging() {
 		try {
 			embeddedservice_bootstrap.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
-
-			embeddedservice_bootstrap.init(
-				'00DC4000005pndJ',
-				'BKT_Web_Messaging',
-				'https://prolim5--dev.sandbox.my.site.com/ESWBKTWebMessag1795084193729',
-				{
-					scrt2URL: 'https://prolim5--dev.sandbox.my.salesforce-scrt.com'
-				}
-			);
+			embeddedservice_bootstrap.init('00DC4000005pndJ','BKT_Web_Messaging','https://prolim5--dev.sandbox.my.site.com/ESWBKTWebMessag1795084193729',{scrt2URL: 'https://prolim5--dev.sandbox.my.salesforce-scrt.com'});
 		} catch (err) {
 			console.error('Error loading Embedded Messaging: ', err);
 		}
